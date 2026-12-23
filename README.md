@@ -7,8 +7,8 @@ _The app handles loading data only. For features such as exporting and deleting 
 ## 1. Install the App
 
 Download the latest installer for
-[Windows](https://github.com/bullhorn/dataloader-app/releases/download/v2.13.6/Bullhorn-Data-Loader-Setup-2.13.6.exe)
-or [Mac](https://github.com/bullhorn/dataloader-app/releases/download/v2.13.6/Bullhorn-Data-Loader-2.13.6.dmg)
+[Windows](https://github.com/bullhorn/dataloader-app/releases/download/v2.13.7/Bullhorn-Data-Loader-Setup-2.13.7.exe)
+or [Mac](https://github.com/bullhorn/dataloader-app/releases/download/v2.13.7/Bullhorn-Data-Loader-2.13.7.dmg)
 
 ## 2. Enter your Credentials
 
